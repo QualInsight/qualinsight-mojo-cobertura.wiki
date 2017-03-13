@@ -1,4 +1,8 @@
-The latest version of the plugin can be retrieved from [Maven central](https://repo1.maven.org/maven2/com/qualinsight/mojo/cobertura/qualinsight-mojo-cobertura-core/). A full usage example is available (see [qualinsight-mojo-cobertura-example](https://github.com/pawlakm/qualinsight-mojo-cobertura-example).)
+The latest version of the plugin is:
+
+[![Maven Central](https://maven-badges.herokuapp.com/maven-central/com.qualinsight.mojo.cobertura/qualinsight-mojo-cobertura/badge.svg)](https://maven-badges.herokuapp.com/maven-central/com.qualinsight.mojo.cobertura/qualinsight-mojo-cobertura)
+
+It can be retrieved from [Maven central](https://repo1.maven.org/maven2/com/qualinsight/mojo/cobertura/qualinsight-mojo-cobertura-core/). A full usage example is available (see [qualinsight-mojo-cobertura-example](https://github.com/pawlakm/qualinsight-mojo-cobertura-example).)
 
 **Note**: the plugin is compatible with Java 1.6 (since version 1.0.5)
 
