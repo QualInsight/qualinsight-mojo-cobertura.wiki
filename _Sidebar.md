@@ -7,7 +7,7 @@
   * [Instrumentation](Instrumentation)
   * [Reporting](Reporting)
 * [Default directory structure](Default directory structure)
-* [Report conversion to SonarQube format](Report conversion)
+* [Using with SonarQube](Report conversion to SonarQube generic test coverage format)
 * [Using with Jetty](Using with Jetty)
 * [Comparison with cobertura-maven-plugin](Comparison)
 * [Contributing](Contributing)
