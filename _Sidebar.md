@@ -11,4 +11,4 @@
 * [Using with Jetty](https://github.com/QualInsight/qualinsight-mojo-cobertura/wiki/Gathering-IT-test-coverage-data-when-running-instrumented-code-on-Jetty)
 * [Comparison with cobertura-maven-plugin](https://github.com/QualInsight/qualinsight-mojo-cobertura/wiki/How-does-the-qualinsight-mojo-cobertura-core-plugin-compare-to-the-cobertura-maven-plugin-%3F)
 * [Known limitations](https://github.com/QualInsight/qualinsight-mojo-cobertura/wiki/Known-limitations)
-* [Contributing](https://github.com/QualInsight/qualinsight-mojo-cobertura/wiki/Contributing-to-the-project)
+* [Contributing](https://github.com/QualInsight/qualinsight-contribution-guidelines/wiki)
