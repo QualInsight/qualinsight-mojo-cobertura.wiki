@@ -6,4 +6,6 @@ First, when running integration tests, the plugin adds the produced ``jar`` file
 
 Second, there is a [bug](https://issues.apache.org/jira/browse/SUREFIRE-1343) in Maven Failsafe plugin version ``2.19.x`` that makes it ignore overridden test classes directory. This forbids using Failsafe's ``testClassesDirectory`` configuration to circumvent the first issue.
 
-Therefor, Maven Failsafe plugin version ``2.19.x`` is currently unusable with ``qualinsight-mojo-cobertura`` and we ask users to stick with version ``2.18.1``.
+Therefor, Maven Failsafe plugin version ``2.19.x`` is currently unusable with ``qualinsight-mojo-cobertura`` and we ask users to stick with version ``2.18.1`` for now.
+
+Special thanks to [jakob-o](https://github.com/jakob-o) for having reported and investigated this issue.
