@@ -14,10 +14,10 @@ A working configuration using the default setup looks like this
         <executions>
           <execution>
             <id>integration-test</id>
-              <goals>
-                <goal>integration-test</goal>
-                <goal>verify</goal>
-              </goals>
+            <goals>
+              <goal>integration-test</goal>
+              <goal>verify</goal>
+            </goals>
           </execution>
         </executions>                
       </plugin>
