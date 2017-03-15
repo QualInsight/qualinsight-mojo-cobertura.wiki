@@ -16,8 +16,8 @@ A working configuration using the default setup looks like this
             <id>integration-test</id>
               <goals>
                 <goal>integration-test</goal>
-                  <goal>verify</goal>
-                </goals>
+                <goal>verify</goal>
+              </goals>
           </execution>
         </executions>                
       </plugin>
